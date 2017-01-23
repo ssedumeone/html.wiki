@@ -3,6 +3,6 @@ Wasnt an easy path.Started with fighting and following some tutorial on how to i
 Downloaded Aptana radrails failed too!.I decided to go real command line.I installed Ubuntu.Ever since then iam on my way with no issues moving swiftly like a swift.
 I hope nothing will stop me.I have a dream and I will achieve it
 
-file:///home/ronny/Pictures/Screenshot%20from%202017-01-23%2010:56:57.png
+
 
  
